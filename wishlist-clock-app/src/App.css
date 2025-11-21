@@ -1,0 +1,17 @@
+.app-content {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: grid;
+}
+
+.title {
+  background-color: rgb(96, 95, 95);
+  color: whitesmoke;
+  width: fit-content;
+  height: 80px;
+  border-radius: 10px;
+  box-shadow: 1px 3px 5px 1px black;
+}
